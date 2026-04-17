@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>متجر أدوات القهوة المختصة</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+        <h1>متجر القهوة الرائع ☕</h1>
+        <h1>(ريناد خليف الخريصي الشمري)</h1>
+        <p>كل ما تحتاجه لتحضير قهوتك في المنزل</p>
+    </header>
+
+    
+    
+    <div class="container">
+        <h3>لماذا تختار متجرنا؟</h3>
+        <ul>
+            <li>أجود أنواع البن المختص.</li>
+            <li>توصيل سريع لجميع مناطق المملكة.</li>
+            <li>أدوات أصلية ومضمونة.</li>
+        </ul>
+        <div class="product-card">
+            <img src="1.jpg" alt="مطحنة قهوة">
+            <h3>مطحنة يدوية</h3>
+            <p>السعر: 150 ريال</p>
+            <button onclick="addToCart('مطحنة يدوية')">إضافة للسلة</button>
+        </div>
+
+        <div class="product-card">
+            <img src="2.jpg" alt="إبريق ترشيح">
+            <h3>إبريق ترشيح V60</h3>
+            <p>السعر: 85 ريال</p>
+            <button onclick="addToCart('إبريق ترشيح')">إضافة للسلة</button>
+        </div>
+                <div class="product-card">
+            <img src="3.jpg" alt="إسبريسو">
+            <h3>إسبريسو</h3>
+            <p>السعر: 65 ريال</p>
+            <button onclick="addToCart('إسبريسو')">إضافة للسلة</button>
+        </div>
+
+        <div class="contact-form">
+            <h3>تواصل معنا لطلب خاص</h3>
+            <form id="orderForm">
+                <input type="text" id="userName" placeholder="اسمك الكريم" required>
+                <select id="productType">
+                    <option value="حبوب بن">حبوب بن</option>
+                    <option value="أدوات تقطير">أدوات تقطير</option>
+                </select>
+                <button type="button" onclick="validateForm()">إرسال الطلب</button>
+            </form>
+            <p id="feedback"></p>
+        </div>
+        
+    </div>
+
+    <script src="js.js"></script>
+</body>
+</html>
